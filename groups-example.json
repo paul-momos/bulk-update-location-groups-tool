@@ -1,0 +1,220 @@
+[
+    {
+        "id": "07b34407-0393-4464-ab2b-0a7e3eb1bf9b",
+        "locationGroup": "New Test Bulk Locations",
+        "brandId": "2dc768f5-292a-4160-8c34-de061437c193",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2026-01-14T05:38:51.371Z",
+        "updated": "2026-01-14T05:38:51.371Z",
+        "outletLocationGroups": [
+            "55d67114-4fca-42ff-b1b1-36232961451b",
+            "8fc769b7-745e-4c26-ac7c-fa4c205de4a9",
+            "1334c03a-3b51-400e-b438-13cff8670111",
+            "e7db3ea1-12ea-45af-a883-0c268eec411b",
+            "4cf5c520-ff14-4d18-89b1-fd476ebfa3dc"
+        ]
+    },
+    {
+        "id": "640d70a5-1542-41ce-bc2e-3069c5a8a216",
+        "locationGroup": "New Test Group Location Selector 1",
+        "brandId": "2dc768f5-292a-4160-8c34-de061437c193",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2026-01-13T10:58:02.224Z",
+        "updated": "2026-01-14T04:37:21.696Z",
+        "outletLocationGroups": [
+            "1334c03a-3b51-400e-b438-13cff8670111",
+            "4cf5c520-ff14-4d18-89b1-fd476ebfa3dc",
+            "990e7000-94ab-4c47-9471-db56984097f6",
+            "8fc769b7-745e-4c26-ac7c-fa4c205de4a9",
+            "e7db3ea1-12ea-45af-a883-0c268eec411b",
+            "4ddd1e82-8e45-4412-af23-b76d6ee93b9e",
+            "55d67114-4fca-42ff-b1b1-36232961451b"
+        ]
+    },
+    {
+        "id": "cd9f37e8-bb71-46c5-82a9-2a79fb9b723f",
+        "locationGroup": "Test All Locations",
+        "brandId": "0559c60b-271e-4616-a563-35f1b57aceca",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2026-01-12T07:35:30.135Z",
+        "updated": "2026-01-12T07:35:30.133Z",
+        "outletLocationGroups": [
+            "919bcc66-01a2-4daf-95e0-b09bf882676e",
+            "5b004396-6522-4c21-897e-a84d243c7512"
+        ]
+    },
+    {
+        "id": "9f350e8a-ab18-4469-b597-33c4e5430935",
+        "locationGroup": "Test comma,",
+        "brandId": "0564f5ba-d106-42a9-8bc4-81f5ba353092",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2025-10-31T07:05:53.515Z",
+        "updated": "2025-10-31T07:05:53.515Z",
+        "outletLocationGroups": [
+            "9b6a64c8-9a2b-4262-9369-3742e999fa98"
+        ]
+    },
+    {
+        "id": "8831ab43-5214-48f1-b47e-9b5d0d8725ea",
+        "locationGroup": "another one",
+        "brandId": "b69de1ba-546c-4973-89b9-b18aa8bed6ae",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2025-09-23T01:00:05.502Z",
+        "updated": "2025-09-23T01:00:05.502Z",
+        "outletLocationGroups": [
+            "462646e4-5bda-4741-b941-d5b481186da4"
+        ]
+    },
+    {
+        "id": "ac38fd43-0fac-43f1-ab69-6478bcfc0353",
+        "locationGroup": "new loc",
+        "brandId": "b69de1ba-546c-4973-89b9-b18aa8bed6ae",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2025-09-23T00:59:50.249Z",
+        "updated": "2025-09-23T00:59:50.249Z",
+        "outletLocationGroups": [
+            "462646e4-5bda-4741-b941-d5b481186da4"
+        ]
+    },
+    {
+        "id": "e5564e5b-5a89-45bb-8f27-aff05b29b796",
+        "locationGroup": "Jan Test 8-13",
+        "brandId": "74ef6531-1de7-4807-9783-9c56567a4785",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "3429ce16-5a3c-4631-b2e1-22b98398a22c",
+        "updatedBy": "3429ce16-5a3c-4631-b2e1-22b98398a22c",
+        "created": "2024-08-13T05:53:49.030Z",
+        "updated": "2024-08-13T05:56:38.647Z",
+        "outletLocationGroups": [
+            "09cc2f60-e29d-4087-8f35-a7b7bd367d42",
+            "f7f09eb4-1eea-4028-8dee-286bc1f5d3bd",
+            "f2884630-a023-4fd9-a4c2-004fcb63ab38"
+        ]
+    },
+    {
+        "id": "4a66fc96-5f23-46f8-a9ab-b11089e08e7d",
+        "locationGroup": "LocGroup2",
+        "brandId": "e7d9d934-2b4b-4216-aee0-b6e44a7b04bd",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "3429ce16-5a3c-4631-b2e1-22b98398a22c",
+        "updatedBy": "3429ce16-5a3c-4631-b2e1-22b98398a22c",
+        "created": "2023-11-17T14:28:58.337Z",
+        "updated": "2023-11-17T14:28:58.336Z",
+        "outletLocationGroups": [
+            "966397c3-885f-40c9-afdd-58e908bda811",
+            "075d2667-d911-439e-82dc-1080f3f0d432",
+            "902e7c04-6961-4a57-8ad5-04ef9d5f70de",
+            "375bf58c-d453-4f56-ab2c-d53c85fb2e30",
+            "3bafd907-417c-4f84-9078-f6faa56bd49f"
+        ]
+    },
+    {
+        "id": "3f30062f-afb4-4499-a548-b28db4a55100",
+        "locationGroup": "LocGroup1",
+        "brandId": "e7d9d934-2b4b-4216-aee0-b6e44a7b04bd",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "3429ce16-5a3c-4631-b2e1-22b98398a22c",
+        "updatedBy": "3429ce16-5a3c-4631-b2e1-22b98398a22c",
+        "created": "2023-11-17T14:28:45.674Z",
+        "updated": "2023-11-17T14:28:45.673Z",
+        "outletLocationGroups": [
+            "966397c3-885f-40c9-afdd-58e908bda811",
+            "075d2667-d911-439e-82dc-1080f3f0d432",
+            "902e7c04-6961-4a57-8ad5-04ef9d5f70de",
+            "375bf58c-d453-4f56-ab2c-d53c85fb2e30",
+            "3bafd907-417c-4f84-9078-f6faa56bd49f"
+        ]
+    },
+    {
+        "id": "c1bdcd06-a64d-41a4-91ee-d1028a37b20f",
+        "locationGroup": "New Postgres Upgrade Testing",
+        "brandId": "7f62a2ed-3dc5-4d9a-80c6-a203451dc30d",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "d184f0c5-21fd-42d2-8c1d-544ce170d666",
+        "updatedBy": "d184f0c5-21fd-42d2-8c1d-544ce170d666",
+        "created": "2023-09-02T07:32:00.892Z",
+        "updated": "2023-09-02T07:32:00.892Z",
+        "outletLocationGroups": [
+            "ba23296b-b106-45dd-816f-29bc1dc94c8f",
+            "b4ae31fb-4904-4983-9f62-8aa703cdce77"
+        ]
+    },
+    {
+        "id": "19d9e903-9ef7-44df-b22d-edfcbf752f3c",
+        "locationGroup": "New Group Buddy",
+        "brandId": "7f62a2ed-3dc5-4d9a-80c6-a203451dc30d",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "d184f0c5-21fd-42d2-8c1d-544ce170d666",
+        "updatedBy": "d184f0c5-21fd-42d2-8c1d-544ce170d666",
+        "created": "2023-09-02T07:30:37.707Z",
+        "updated": "2023-09-02T07:30:37.707Z",
+        "outletLocationGroups": [
+            "ba23296b-b106-45dd-816f-29bc1dc94c8f"
+        ]
+    },
+    {
+        "id": "1d5baaa7-2f2f-4141-b69b-0f9bc096f49b",
+        "locationGroup": "Manhattan",
+        "brandId": "2dc768f5-292a-4160-8c34-de061437c193",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2023-03-15T11:57:46.815Z",
+        "updated": "2023-03-15T11:57:46.815Z",
+        "outletLocationGroups": [
+            "8fc769b7-745e-4c26-ac7c-fa4c205de4a9"
+        ]
+    },
+    {
+        "id": "46bed40b-328f-4db3-92d1-23d572b7cdf0",
+        "locationGroup": "Northeast",
+        "brandId": "2dc768f5-292a-4160-8c34-de061437c193",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2023-03-15T11:57:18.214Z",
+        "updated": "2023-03-15T11:57:18.214Z",
+        "outletLocationGroups": [
+            "8fc769b7-745e-4c26-ac7c-fa4c205de4a9"
+        ]
+    },
+    {
+        "id": "7ad2b2f2-2802-41a8-a9bc-e5665d070518",
+        "locationGroup": "NE",
+        "brandId": "2dc768f5-292a-4160-8c34-de061437c193",
+        "accountId": "55924836-3d6f-40e2-adb0-33b1873ddef3",
+        "status": "ENABLED",
+        "createdBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "updatedBy": "47cd9cb6-f642-40e5-a0c7-4e03011abdbe",
+        "created": "2023-03-15T11:57:18.214Z",
+        "updated": "2023-03-15T11:57:18.214Z",
+        "outletLocationGroups": [
+            "8fc769b7-745e-4c26-ac7c-fa4c205de4a9"
+        ]
+    }
+]
